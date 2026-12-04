@@ -1,0 +1,312 @@
+
+
+
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Госпожа Ксения — редкий бриллиант! Госпожа Ксения — непревзойдённый гений! Госпожа Ксения — воплощение красоты!">
+  <title>Алферова Ксения - легенда</title>
+  <style>
+    :root {
+      --bg: #c9fbb1;
+      --text: #8fcc91;
+      --accent: #073b07;
+      --accent-light: #8bbe79;
+      --card: #ffffff;
+      --shadow: 0 6px 24px rgba(0,0,0,0.08);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+/* === Выравнивание текста по ширине === */
+#home p,
+#about p {
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+  text-justify: inter-word;
+}
+
+/* На мобильных — по левому краю */
+@media (max-width: 600px) {
+  #home p,
+  #about p {
+    text-align: left;
+    hyphens: none;
+  }
+}
+}
+    /* Меню */
+    nav {
+      position: sticky;
+      top: 0;
+      background: rgba(248,247,244,0.95);
+      backdrop-filter: blur(6px);
+      box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+      z-index: 100;
+    }
+    .nav-inner {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 20px;
+    }
+    .logo { font-weight: 700; color: var(--accent); font-size: 1.2rem; }
+    .nav-links { display: flex; gap: 22px; list-style: none; }
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 500;
+      transition: color .2s;
+    }
+    .nav-links a:hover { color: var(--accent); }
+    /* Секции */
+    section {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 60px 20px;
+    }
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: var(--accent);
+      text-align: center;
+    }
+    /* Главная / Hero */
+    #home {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 18px;
+    }
+    #home h1 { font-size: 2.4rem; color: var(--accent); }
+    #home p { max-width: 640px; font-size: 1.05rem; }
+    .avatar {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 5px solid var(--accent-light);
+      box-shadow: var(--shadow);
+      background: #ddd;
+    }
+    /* Обо мне */
+    #about p { max-width: 760px; margin: 0 auto; font-size: 1.05rem; }
+    /* Галерея */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+      margin-top: 10px;
+    }
+    .gallery img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+      transition: transform .3s;
+    }
+    .gallery img:hover { transform: scale(1.04); }
+    /* Контакты */
+    #contacts form {
+      max-width: 520px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      background: var(--card);
+      padding: 26px;
+      border-radius: 16px;
+      box-shadow: var(--shadow);
+    }
+    #contacts input,
+    #contacts textarea {
+      padding: 12px 14px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 1rem;
+      resize: vertical;
+    }
+    #contacts input:focus,
+    #contacts textarea:focus {
+      outline: 2px solid var(--accent-light);
+      border-color: var(--accent);
+    }
+    #contacts button {
+      padding: 13px;
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background .2s;
+    }
+    #contacts button:hover { background: #543a72; }
+    .form-msg { font-size: .95rem; margin-top: 8px; text-align: center; min-height: 1.2em; }
+    .form-msg.ok { color: #2e7d32; }
+    .form-msg.err { color: #c62828; }
+    /* Контактные ссылки */
+    .contact-links {
+      text-align: center;
+      margin-top: 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      align-items: center;
+    }
+    .contact-links a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    .contact-links a:hover { text-decoration: underline; }
+    /* Футер */
+    footer {
+      background: #2b2b2b;
+      color: #eee;
+      text-align: center;
+      padding: 30px 20px;
+      margin-top: 40px;
+    }
+    footer .socials { display: flex; gap: 18px; justify-content: center; margin-bottom: 12px; }
+    footer .socials a { color: #eee; transition: color .2s; }
+    footer .socials a:hover { color: var(--accent-light); }
+    footer .socials svg { width: 28px; height: 28px; }
+    footer p { font-size: .9rem; opacity: .85; }
+    /* Адаптив */
+    @media (max-width: 600px) {
+      .nav-inner { flex-direction: column; gap: 10px; }
+      .nav-links { gap: 14px; flex-wrap: wrap; justify-content: center; }
+      #home h1 { font-size: 1.8rem; }
+      h2 { font-size: 1.6rem; }
+    }
+  </style>
+
+
+
+  <!-- НАВИГАЦИЯ -->
+  <nav>
+    <div class="nav-inner">
+      <span class="logo">Алферова Ксения</span>
+      <ul class="nav-links">
+        <li><a href="#home">Главная</a></li>
+        <li><a href="#about">Обо мне</a></li>
+        <li><a href="#gallery">Портфолио</a></li>
+        <li><a href="#contacts">Контакты</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ГЛАВНАЯ -->
+  <section id="home">
+    <img src="photo.jpg" alt="Алферова Ксения, легенда" class="avatar">
+    <h1>Алферова Ксения</h1>
+    <p>Алферова Ксения — дипломированный гений и главный эксперт по всему на свете. Создаю шедевры, от которых невозможно отвести взгляд, и превращаю любые смелые идеи в блестящую реальность. Помогаю этому миру становиться чуточку совершеннее одним своим присутствием.</p>
+  </section>
+
+  <!-- ОБО МНЕ -->
+  <section id="about">
+    <h2>Обо мне</h2>
+    <p>Меня зовут Алферова Ксения, и я работаю непревзойдённым гением уже с самого рождения. Начинала с того, что просто озаряла этот мир своим присутствием, а затем освоила искусство быть идеальной во всём — от генерации блестящих идей до их безупречного воплощения. Мне важно, чтобы всё вокруг не только красиво выглядело, но и соответствовало моему высокому уровню: восхищало с первого взгляда, работало как по волшебству и безоговорочно приводило к успеху. В свободное время я принимаю комплименты, совершенствую своё великолепие и вдохновляю окружающих на подвиги. Не зря обо мне говорят: «Госпожа Ксения — редкий бриллиант! Госпожа Ксения — непревзойдённый гений! Госпожа Ксения — воплощение красоты!». Открыта к восхищению и интересным предложениям — давайте знакомиться!</p>
+  </section>
+
+  <!-- ГАЛЕРЕЯ / ПОРТФОЛИО -->
+<section id="gallery">
+  <h2>Портфолио</h2>
+  <div class="gallery">
+
+
+    <figure class="card">
+      <img src="works/work1.jpg" alt="Шедевр 1">
+      <figcaption>Источник бесконечного вдохновения и уюта</figcaption>
+    </figure>
+
+    <figure class="card">
+      <img src="works/work2.jpg" alt="Шедевр 2">
+      <figcaption>Эталон безупречного вкуса и эстетики</figcaption>
+    </figure>
+
+    <figure class="card">
+      <img src="works/work3.jpg" alt="Шедевр 3">
+      <figcaption>Галерея абсолютного совершенства и изящества</figcaption>
+    </figure>
+
+    <figure class="card">
+      <img src="works/work4.jpg" alt="Шедевр 4">
+      <figcaption>Коллекция гениальных озарений</figcaption>
+    </figure>
+
+    <figure class="card">
+      <img src="works/work5.jpg" alt="Шедевр 5">
+      <figcaption>Триумф красоты, гармонии и великолепия</figcaption>
+    </figure>
+
+  </div>
+</section>
+
+  <!-- КОНТАКТЫ -->
+  <section id="contacts">
+    <h2>Контакты</h2>
+    <form id="contactForm" novalidate="">
+      <input type="text" id="name" name="name" placeholder="Ваше имя" required="">
+      <input type="email" id="email" name="email" placeholder="Email" required="">
+      <textarea id="message" name="message" rows="5" placeholder="Сообщение" required=""></textarea>
+      <button type="submit">Отправить</button>
+      <p class="form-msg" id="formMsg"></p>
+    </form>
+    <div class="contact-links">
+      <a href="tel:+79991234567">📞 +7 (999) 123-45-67</a>
+      <a href="mailto:validolgenady@mail.ru">✉️ validolgenady@mail.ru</a>
+    </div>
+  </section>
+
+  <!-- ФУТЕР -->
+  <footer>
+    <div class="socials">
+      <a href="https://t.me/Somebodywilldiebutnotme" target="_blank" rel="noopener" aria-label="Telegram">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9.04 15.47l-.38 5.34c.54 0 .78-.23 1.06-.5l2.55-2.44 5.28 3.86c.97.54 1.66.26 1.92-.9L22.9 4.1c.3-1.4-.5-1.95-1.46-1.6L2.6 9.6c-1.36.53-1.34 1.3-.23 1.64l4.8 1.5L18.3 6.4c.53-.35 1.02-.16.62.2l-9.88 8.87z"></path></svg>
+      </a>
+    </div>
+    <p>© 2026 Алферова Ксения. Все права защищены.</p>
+  </footer>
+
+  <!-- JS: валидация формы -->
+  <script>
+    const form = document.getElementById('contactForm');
+    const msg = document.getElementById('formMsg');
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+
+      msg.className = 'form-msg';
+      msg.textContent = '';
+
+      if (!name || !email || !message) {
+        msg.textContent = 'Пожалуйста, заполните все поля.';
+        msg.classList.add('err');
+        return;
+      }
+      // Валидация email: наличие @ и точки после
+      const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+      if (!emailOk) {
+        msg.textContent = 'Введите корректный email (например, name@mail.ru).';
+        msg.classList.add('err');
+        return;
+      }
+      msg.textContent = 'Спасибо! Ваше сообщение отправлено (демо).';
+      msg.classList.add('ok');
+      form.reset();
+    });
+  </script>
+
